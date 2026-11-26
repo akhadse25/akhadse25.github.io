@@ -395,34 +395,34 @@
       ]
     },
     {
-        "id": "2026-11-19-launch-day-99-metacritic",
-        "date": "2026-11-19",
-        "title": "GTA VI is finally here — and the critics just gave it a 99",
-        "body": [
-            "<p>After 13 years, two delays, and a countdown that ran for months on this very homepage, <strong>Grand Theft Auto VI is out</strong>. The game unlocked at <strong>midnight local time on Thursday, November 19</strong>, rolling around the world from New Zealand, with the US unlocking at midnight Eastern. Jason Duval and Lucia Caminos are finally playable — and Leonida is open for business.</p>",
-            "<p>The verdict from critics is about as strong as review scores get. The embargo lifted as New Zealand unlocked, and the first wave put GTA VI at <strong>99 out of 100 on Metacritic</strong> — tying <em>The Legend of Zelda: Ocarina of Time</em> (1998) for the highest score in the site's history, with around 150 critics counted so far and every one of them positive. IGN's Luke Reilly wrote he sees <em>\"no real limit\"</em> to the time he could spend in Vice City; Bloomberg called it a masterpiece; the <em>New York Times</em> called it a game about love and relationships, not just chaos. One caveat: this is the critics' score on day one, before most players have finished — or started — a story reported to take about 50 hours. The players' verdict is still to come.</p>",
-            "<p>The commercial scale is just as absurd. Sensor Tower's latest estimate puts pre-launch sales at <strong>17.07 million copies and about $1.65 billion</strong> — up from the $1.18 billion we reported on Monday — and Take-Two's shares rose more than 6% on Wednesday as the reviews landed. <em>Estimated, not official:</em> Rockstar and Take-Two still haven't published a number. The launch broke streaming records too: nearly <strong>2.3 million people were watching GTA VI on Twitch</strong> by midday in Europe, and BambooHR reports one in five salaried US workers planned to take today off, with 32% more time off booked than the same day last year.</p>",
-            "<p>Launch night wasn't flawless. PS5 players reported <strong>PlayStation Network sign-in trouble within minutes of the US unlock</strong> — Sony's status page showed no outage — and there's a required PS5 system update of about 1.3 GB to install before you play, on top of the 212 GB game and Rockstar's pre-launch patch 1.002.001. If you're still downloading, you're not alone: install the system update first, then the game.</p>",
-            "<p>The countdown on this homepage has hit zero, but the week isn't over: <strong>GTA VI: The Festival</strong> takes over Mana Wynwood in Miami on Saturday, November 21, and we're streaming the game live from our own PS5 right now — hit <strong>Watch</strong> in the nav or the button on the homepage. Thirteen years of waiting, and Vice City is finally open. See you in Leonida.</p>"
-        ],
-        "sources": [
-            {
-                "label": "Le Monde — 'Grand Theft Auto VI': Rockstar's latest release earns rave reviews from international critics",
-                "url": "https://www.lemonde.fr/en/pixels/article/2026/11/19/grand-theft-auto-vi-rockstar-s-latest-release-earns-rave-reviews-from-international-critics_6784054_13.html"
-            },
-            {
-                "label": "USA Today — GTA 6 launches: Live updates as gamers explore Vice City",
-                "url": "https://www.usatoday.com/story/tech/gaming/2026/11/19/gta-6-live-updates--live/92811863007/"
-            },
-            {
-                "label": "TradingView — GTA 6 draws over 2.4M Twitch viewers; TTWO stock jumps as early posts indicate rave reviews",
-                "url": "https://www.tradingview.com/news/stocktwits:a2ad60a77094b:0-gta-6-draws-over-2-4m-twitch-viewers-ttwo-stock-jumps-pre-market-as-early-posts-indicate-rave-reviews/"
-            },
-            {
-                "label": "Happy Gamer — GTA 6 launch night: PSN sign-in problems, a required PS5 update and 17.1M sales",
-                "url": "https://happygamer.com/gta-6-launch-night-psn-ps5-update-sales-176014/"
-            }
-        ]
+      "id": "2026-11-19-launch-day-99-metacritic",
+      "date": "2026-11-19",
+      "title": "GTA VI is finally here — and the critics just gave it a 99",
+      "body": [
+        "<p>After 13 years, two delays, and a countdown that ran for months on this very homepage, <strong>Grand Theft Auto VI is out</strong>. The game unlocked at <strong>midnight local time on Thursday, November 19</strong>, rolling around the world from New Zealand, with the US unlocking at midnight Eastern. Jason Duval and Lucia Caminos are finally playable — and Leonida is open for business.</p>",
+        "<p>The verdict from critics is about as strong as review scores get. The embargo lifted as New Zealand unlocked, and the first wave put GTA VI at <strong>99 out of 100 on Metacritic</strong> — tying <em>The Legend of Zelda: Ocarina of Time</em> (1998) for the highest score in the site's history, with around 150 critics counted so far and every one of them positive. IGN's Luke Reilly wrote he sees <em>\"no real limit\"</em> to the time he could spend in Vice City; Bloomberg called it a masterpiece; the <em>New York Times</em> called it a game about love and relationships, not just chaos. One caveat: this is the critics' score on day one, before most players have finished — or started — a story reported to take about 50 hours. The players' verdict is still to come.</p>",
+        "<p>The commercial scale is just as absurd. Sensor Tower's latest estimate puts pre-launch sales at <strong>17.07 million copies and about $1.65 billion</strong> — up from the $1.18 billion we reported on Monday — and Take-Two's shares rose more than 6% on Wednesday as the reviews landed. <em>Estimated, not official:</em> Rockstar and Take-Two still haven't published a number. The launch broke streaming records too: nearly <strong>2.3 million people were watching GTA VI on Twitch</strong> by midday in Europe, and BambooHR reports one in five salaried US workers planned to take today off, with 32% more time off booked than the same day last year.</p>",
+        "<p>Launch night wasn't flawless. PS5 players reported <strong>PlayStation Network sign-in trouble within minutes of the US unlock</strong> — Sony's status page showed no outage — and there's a required PS5 system update of about 1.3 GB to install before you play, on top of the 212 GB game and Rockstar's pre-launch patch 1.002.001. If you're still downloading, you're not alone: install the system update first, then the game.</p>",
+        "<p>The countdown on this homepage has hit zero, but the week isn't over: <strong>GTA VI: The Festival</strong> takes over Mana Wynwood in Miami on Saturday, November 21, and we're streaming the game live from our own PS5 right now — hit <strong>Watch</strong> in the nav or the button on the homepage. Thirteen years of waiting, and Vice City is finally open. See you in Leonida.</p>"
+      ],
+      "sources": [
+        {
+          "label": "Le Monde — 'Grand Theft Auto VI': Rockstar's latest release earns rave reviews from international critics",
+          "url": "https://www.lemonde.fr/en/pixels/article/2026/11/19/grand-theft-auto-vi-rockstar-s-latest-release-earns-rave-reviews-from-international-critics_6784054_13.html"
+        },
+        {
+          "label": "USA Today — GTA 6 launches: Live updates as gamers explore Vice City",
+          "url": "https://www.usatoday.com/story/tech/gaming/2026/11/19/gta-6-live-updates--live/92811863007/"
+        },
+        {
+          "label": "TradingView — GTA 6 draws over 2.4M Twitch viewers; TTWO stock jumps as early posts indicate rave reviews",
+          "url": "https://www.tradingview.com/news/stocktwits:a2ad60a77094b:0-gta-6-draws-over-2-4m-twitch-viewers-ttwo-stock-jumps-pre-market-as-early-posts-indicate-rave-reviews/"
+        },
+        {
+          "label": "Happy Gamer — GTA 6 launch night: PSN sign-in problems, a required PS5 update and 17.1M sales",
+          "url": "https://happygamer.com/gta-6-launch-night-psn-ps5-update-sales-176014/"
+        }
+      ]
     },
     {
       "id": "2026-11-23-3-79-billion-first-patch",
@@ -451,6 +451,35 @@
         {
           "label": "Push Square — First GTA 6 PS5 Patch Live Now, Get All the Details Here",
           "url": "https://www.pushsquare.com/news/2026/11/first-gta-6-ps5-patch-live-now-get-all-the-details-here"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-game-awards-eight-nominations",
+      "date": "2026-11-26",
+      "title": "Eight nominations, zero doubts: GTA VI is the Game Awards frontrunner",
+      "body": [
+        "<p><strong>Grand Theft Auto VI leads The Game Awards 2026 with eight nominations</strong> — more than any other game — including Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Action/Adventure, and Best Performance for Manni L. Perez as Lucia. The winners are revealed live from the Peacock Theatre in Los Angeles on <strong>December 10</strong>, and fan voting stays open until December 9 at 6 p.m. PT.</p>",
+        "<p>Here's the remarkable part: the nominations were announced on <strong>November 17, two days before the game even launched</strong>, when almost nobody outside the review jury had played it. The judges were betting on early codes and a reputation. A week later, that bet looks prophetic — GTA VI is sitting on a <strong>99 on Metacritic</strong>, tied with <em>Ocarina of Time</em> as the highest-rated game ever, after a $3.79 billion day one that made it the biggest entertainment launch in history.</p>",
+        "<p>The Game of the Year race itself is a six-game field — a tie in jury voting expanded it — and the closest challengers, <em>Control: Resonant</em> and <em>Resident Evil Requiem</em>, trail with six nominations each. The performance nod quietly settled a long-running mystery, too: it publicly confirmed Perez as the voice and performance behind Lucia, ending years of secrecy around the cast.</p>",
+        "<p>So mark December 10 on the calendar — but keep an eye on the bigger open question. As of November 25, Rockstar still hasn't announced or dated any online mode for GTA VI, and the game shipped single-player only. Trophies are nice. The next real news out of Rockstar is almost certainly what comes after them.</p>"
+      ],
+      "sources": [
+        {
+          "label": "Polygon — GTA 6 Officially Becomes Clear Game Awards 2026 Frontrunner",
+          "url": "https://www.polygon.com/game-awards-2026-nominees-most-nominations-gta-6-zelda/"
+        },
+        {
+          "label": "The Hype Magazine — Game Awards 2026 Nominees: GTA 6 Leads With Eight",
+          "url": "https://www.thehypemagazine.com/2026/11/18/game-awards-2026-nominees-gta-6-leads/"
+        },
+        {
+          "label": "TradingView / Stocktwits — GTA 6's Day-One Sales Were Within Reach Of Morgan Stanley's Quarterly Target",
+          "url": "https://www.tradingview.com/news/stocktwits:485d26ba7094b:0-gta-6-s-day-one-sales-were-within-reach-of-morgan-stanley-s-quarterly-target-firm-says-game-vastly-exceeded-high-expectations/"
+        },
+        {
+          "label": "Windows Forum — Does GTA 6 Have Multiplayer or Split-Screen?",
+          "url": "https://windowsforum.com/news/does-gta-6-have-multiplayer-or-split-screen-co-op-and-online-status-on-xbox-and-ps5.454038/"
         }
       ]
     }

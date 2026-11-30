@@ -482,6 +482,36 @@
           "url": "https://windowsforum.com/news/does-gta-6-have-multiplayer-or-split-screen-co-op-and-online-status-on-xbox-and-ps5.454038/"
         }
       ]
+    },
+    {
+      "id": "2026-11-30-patch-1003-120-fixes",
+      "date": "2026-11-30",
+      "title": "GTA VI's biggest patch yet is out today — around 120 fixes for the bugs blocking your story",
+      "body": [
+        "<p>Rockstar dropped the biggest GTA VI patch yet today, <strong>November 30</strong> — version <strong>1.003.000</strong> on PlayStation (930.087.001 on Xbox), packing around <strong>120 fixes</strong>. It's <strong>1.178 GB on PS5</strong> and <strong>2.34 GB on Xbox Series X|S</strong>, rolling out in waves: a third of players get it now, another third in three hours, and the rest within six. If it hasn't hit your console yet, keep checking today.</p>",
+        "<p>The headline fixes are the ones that actually end playthroughs. Rockstar says it fixed <strong>a significant number of issues across all chapters that were blocking progress</strong>, story missions that simply weren't appearing, and optional missions getting stuck. Specific pain points get named, too: the Chapter 3 bug that stopped you switching characters after 'Missing Tourists', the 'Catering Truck' mission appearing twice and blocking completion, the Xbox framerate going wrong after resuming the game, and getting stuck in first-person view after using the in-game phone. Add in crash fixes, black screens, broken autosave warnings, and a long list of NPC, police, wanted-system and vehicle fixes, and this is the patch the launch-weekend bug reports were building toward.</p>",
+        "<p>It's also a different posture from last week's patch. The first update, 01.002.002 on November 23, arrived with no notes at all — players had to guess what it fixed. This one ships with the full list published on Rockstar's support site, which reads like the studio heard the loudest complaints and worked down the list. Eleven days after launch, the game that scored a 99 is now getting the maintenance a game that size needs.</p>",
+        "<p>In other news from the studio, Rockstar's UK developers have voted on union recognition — and the answer was no. Voting ran <strong>November 12–26</strong>, and <strong>75% voted against</strong> a formal recognition agreement with the IWGB Game Workers Union, with 25% in favor and turnout above 93% (1,544 employees). Rockstar's head of publishing, Jennifer Kolbe, called it a vote of confidence in the studio's culture; the union said it will keep organizing and keep pushing for pay transparency, contractual overtime pay, and protections around AI and layoffs. The result settles the recognition question, but not the legal fight behind it: the employment tribunal over Rockstar's October 2025 dismissal of more than 30 staff is still awaiting a final judgement.</p>",
+        "<p>Looking ahead, the next date on the calendar is <strong>December 10</strong> — The Game Awards, where GTA VI leads the field with eight nominations. Fan voting stays open until December 9 at 6 p.m. PT. And the biggest open question is unchanged: Rockstar still hasn't announced or dated an online mode, or a PC version. The patches are coming fast; the roadmap is still a blank.</p>"
+      ],
+      "sources": [
+        {
+          "label": "Push Square — GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+          "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
+        },
+        {
+          "label": "VGC — GTA 6 has a new update which fixes around 120 bugs and other issues",
+          "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/"
+        },
+        {
+          "label": "Kotaku — Union Vote Fails In Landslide At GTA 6 Studio Rockstar Games",
+          "url": "https://kotaku.com/rockstar-games-union-vote-fails-as-75-percent-of-devs-vote-no-2001000621"
+        },
+        {
+          "label": "gHacks — Rockstar Workers Vote 75% Against Union Recognition After GTA VI Launch",
+          "url": "https://www.ghacks.net/2026/11/27/rockstar-workers-vote-75-against-union-recognition-after-gta-vi-launch/"
+        }
+      ]
     }
   ]
 }

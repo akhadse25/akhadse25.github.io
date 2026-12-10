@@ -572,6 +572,35 @@
           "url": "https://www.tradingview.com/news/stocktwits:4989c2f05094b:0-gta-6-marks-biggest-us-physical-game-launch-since-2023-in-unit-sales-and-revenue-says-veteran-gaming-industry-analyst-mat-piscatella/"
         }
       ]
+    },
+    {
+      "id": "2026-12-10-patch-1003001-online-summer-2027",
+      "date": "2026-12-10",
+      "title": "Rockstar's third GTA VI patch unblocks three broken missions — and GTA Online is reportedly a summer 2027 wait",
+      "body": [
+        "<p>Rockstar pushed out its third GTA VI title update on <strong>December 8</strong> — version <strong>1.003.001</strong> on PS5 (about 612 MB) and <strong>1.0.3.1</strong> on Xbox Series X|S (about 1.77 GB) — and this one is surgical where the November 30 mega-patch was a shotgun blast. The headline fixes are three story missions that could stop you finishing the game: <strong>Fully Catered</strong>, which could appear twice in the mission list and crash on completion; <strong>Power Play</strong>, where players couldn't photograph the objective items or flip the whiteboard; and <strong>The Cartel Heist</strong>, where the explosive bags went missing from the van after dying on the mission — a bug that could block Chapter 3 and the best ending outright.</p>",
+        "<p>The rest of the list is the kind of thing you only notice when it goes wrong: autosaves that now work as expected, a heat haze graphics fix, player models appearing merged or invisible, getting stuck in Joey's Mod Shop, clipping through the map while using the in-game phone, Wanted levels not applying correctly, and LOD pop-in — plus text fixes across supported languages. Why it matters: three weeks after launch, Rockstar is still in triage mode, and the pattern is encouraging — the November 30 patch cleared around 120 blockers, and this one mops up the stragglers that slipped through, including the one standing between players and the best ending. If you've been parked on a broken mission, update and go finish it.</p>",
+        "<p><strong>Reported, not confirmed:</strong> Kotaku reports, citing anonymous sources, that <strong>GTA VI Online won't launch until at least summer 2027</strong>, with a possible beta ahead of it — and that it's still in active development. Rockstar has said nothing, so treat the date as a report, not a promise. But the shape of it fits what Rockstar is already showing us: there is no December DLC for GTA Online this year, with the December 3 Newswire running weekly updates through January 6, 2027 instead. Why it matters: the single-player story is the game for the foreseeable future, and Rockstar — burned by GTA Online's famously rocky 2013 launch — would rather make players wait than ship a broken one. Summer 2027 is a long runway; expect the studio to say nothing at all until it's ready.</p>",
+        "<p>One date left on this week's calendar: <strong>tonight, 7:30 PM Eastern, The Game Awards</strong> — GTA VI goes in with eight nominations including Game of the Year, and a live performance of the game's music on stage (we previewed the night on Monday). The <strong>Original Score</strong> album lands tomorrow, December 11. Winners, reactions, and whatever Rockstar does — or doesn't — say on stage, in the next post.</p>"
+      ],
+      "sources": [
+        {
+          "label": "Game Informer — Grand Theft Auto VI: Latest Update Fixes Broken Story Missions, Autosave And Player Model Bugs, And More",
+          "url": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model"
+        },
+        {
+          "label": "Digital Trends — Rockstar rolls out third GTA 6 update to smooth out story progress and various bugs",
+          "url": "https://www.digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs/"
+        },
+        {
+          "label": "PCQuest — Rockstar Skips GTA Online December DLC Amid GTA 6 Online Delay Rumors and Weekly Update Launch",
+          "url": "https://www.pcquest.com/gaming/rockstar-skips-gta-online-december-dlc-amid-gta-6-online-delay-rumors-and-weekly-update-launch-12888552"
+        },
+        {
+          "label": "AP via TechXplore — 'Grand Theft Auto VI' is here. What to know about the characters, music and all the hype",
+          "url": "https://techxplore.com/news/2026-11-grand-theft-auto-vi-characters.pdf"
+        }
+      ]
     }
   ]
 }

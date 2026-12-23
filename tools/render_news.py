@@ -32,7 +32,8 @@ def render_article(p):
     )
     out = '<article class="post" id="%s">' % esc(p.get("id", ""))
     out += '<p class="date">%s</p>' % esc(p.get("date", ""))
-    out += "<h2>%s</h2>" % esc(p.get("title", ""))
+    out += '<h2><a href="news/%s.html">%s</a></h2>' % (
+        esc(p.get("id", "")), esc(p.get("title", "")))
     out += '<div class="body">%s</div>' % body
     if sources:
         out += '<div class="sources"><h3>Sources</h3><ul>%s</ul></div>' % sources

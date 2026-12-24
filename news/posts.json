@@ -686,6 +686,31 @@
         }
       ],
       "title": "Lucia beat Jason by a whisker as GTA VI took nine PlayStation Platinums — and Leonida still isn't getting snow"
+    },
+    {
+      "id": "2026-12-24-akamai-2-exabytes-completion",
+      "date": "2026-12-24",
+      "title": "GTA VI moved nearly 2 exabytes and weathered 1,000 attacks — and nine in ten players still haven't finished it",
+      "body": [
+        "<p>Christmas Eve in Leonida, and the most revealing GTA VI number this week isn't a sales figure — it's a plumbing figure. In a report published <strong>December 22</strong>, Akamai says it delivered <strong>more than 1,990 petabytes</strong> of GTA VI to PlayStation and Xbox consoles between <strong>November 9 and November 19</strong> — nearly <strong>2 exabytes</strong>, or roughly 400 million HD movies by Akamai's own comparison. Launch-day traffic on its network peaked at about <strong>65 terabits per second</strong>, more than Akamai's entire global network carried at its 2017 peak. <em>Read it as a vendor's account of its own network, not a Rockstar sales total</em> — but even with that caveat, this is what a digital-first launch actually looks like from underneath.</p>",
+        "<p>The quiet hero was the pre-load. About <strong>70% of that volume had already reached consoles before the game unlocked</strong>, spreading a 212 GB download across ten days instead of one midnight stampede — and there were still sign-in issues in the hours before unlock and temporary download errors as regions went live. Meanwhile Akamai says its Prolexic service mitigated <strong>more than 1,000 separate DDoS attacks</strong> on Rockstar between August and November, dozens of them in launch week alone and the largest hitting <strong>471 Gbps</strong>. Why it matters: everyone remembers launch night feeling smooth. This report is the receipt for how much work — and how much incoming fire — that smoothness took.</p>",
+        "<p>And what have players done with all those bytes? Mostly, not finished. Trophy and achievement trackers reported on <strong>December 21</strong> put story completion at only <strong>around 11%</strong> on both PlayStation and Xbox, more than a month after launch — <em>tracker figures, not Rockstar numbers</em>, so treat them as a sample rather than a census. The shape is the story: <strong>65.7%</strong> of tracked PlayStation players finished Chapter 1 and <strong>57.3%</strong> finished Chapter 2, then the line falls off a cliff to <strong>28.2%</strong> for Chapter 3 and <strong>13.2%</strong> for Chapter 4. Less than 1% have 100% completion on either platform. Producer Rob Nelson said the main story plus several optional objectives took him roughly <strong>80 hours</strong> — the completion data says most of Leonida is taking him at his word and wandering instead. Chapter 3 is where the open world wins.</p>",
+        "<p>One festive footnote: <em>GTA Online</em>'s Christmas event rolled into its <strong>December 23–29</strong> rotation this week — snow across Los Santos and Blaine County, the Gooch, Yeti Hunt and Weazel Plaza Shootout back, <strong>GTA$200,000</strong> for winning five Snowball Deathmatches, and that free Maibatsu MonstroCiti still claimable until <strong>January 6</strong>. With no GTA VI multiplayer counterpart announced, Los Santos remains Rockstar's Christmas party venue while Leonida stays warm. Wherever you're spending the holiday — Chapter 3, a snowball fight, or both — merry Christmas from gtageek.</p>"
+      ],
+      "sources": [
+        {
+          "label": "GamesBeat — Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
+          "url": "https://gamesbeat.com/akamai-delivers-nearly-2-exabytes-of-gta-vi-downloads-amid-more-than-1000-cyberattacks-on-rockstar/"
+        },
+        {
+          "label": "Dexerto — Nearly 90% of GTA 6 players still haven't finished the story a month after launch",
+          "url": "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/"
+        },
+        {
+          "label": "Screen Rant — GTA Online's First Post-GTA 6 Christmas Update Has Officially Landed",
+          "url": "https://screenrant.com/gta-online-gta-6-christmas-update/"
+        }
+      ]
     }
   ]
 }
